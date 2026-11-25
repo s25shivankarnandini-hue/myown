@@ -1,0 +1,381 @@
+/* Smart Queue: custom styles layered on Bootstrap 5.3 */
+
+:root {
+    --sq-navy: #0d2c4d;
+    --sq-blue: #0e4a84;
+    --sq-blue-dark: #0a3a68;
+    --sq-amber: #f5a623;
+    --sq-bg: #f4f7fb;
+    --sq-tint: #e4eef9;
+    --sq-line: #d8e1ec;
+    --sq-muted: #55677d;
+
+    --bs-primary: #0e4a84;
+    --bs-primary-rgb: 14, 74, 132;
+    --bs-body-bg: #f4f7fb;
+    --bs-body-color: #10253f;
+    --bs-body-font-family: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --bs-link-color: #0e4a84;
+    --bs-link-hover-color: #0a3a68;
+    --bs-border-color: #d8e1ec;
+    --bs-secondary-color: #55677d;
+}
+
+body {
+    font-family: var(--bs-body-font-family);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+    font-weight: 800;
+    letter-spacing: -0.015em;
+}
+
+.text-muted {
+    color: var(--sq-muted) !important;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    font-weight: 700;
+    border-radius: 0.65rem;
+}
+
+.btn-primary {
+    --bs-btn-bg: #0e4a84;
+    --bs-btn-border-color: #0e4a84;
+    --bs-btn-hover-bg: #0a3a68;
+    --bs-btn-hover-border-color: #0a3a68;
+    --bs-btn-active-bg: #082f55;
+    --bs-btn-active-border-color: #082f55;
+    --bs-btn-focus-shadow-rgb: 14, 74, 132;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #0e4a84;
+    --bs-btn-border-color: #0e4a84;
+    --bs-btn-hover-bg: #0e4a84;
+    --bs-btn-hover-border-color: #0e4a84;
+    --bs-btn-active-bg: #0a3a68;
+    --bs-btn-active-border-color: #0a3a68;
+}
+
+a:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible {
+    outline: 3px solid var(--sq-amber);
+    outline-offset: 2px;
+}
+
+/* ---------- Skip link ---------- */
+.skip-link {
+    position: absolute;
+    left: 0.75rem;
+    top: 0.75rem;
+    z-index: 2000;
+    padding: 0.5rem 1rem;
+    background: #fff;
+    color: var(--sq-navy);
+    border-radius: 0.5rem;
+    font-weight: 700;
+}
+
+/* ---------- Navigation ---------- */
+.site-nav {
+    background: var(--sq-navy);
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+}
+
+.site-nav .navbar-brand {
+    color: #fff;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.site-nav .navbar-brand i {
+    color: var(--sq-amber);
+    font-size: 1.5rem;
+}
+
+.site-nav .nav-link {
+    color: rgba(255, 255, 255, 0.82);
+    font-weight: 600;
+    padding: 0.55rem 0.9rem;
+}
+
+.site-nav .nav-link:hover {
+    color: #fff;
+}
+
+.site-nav .nav-link.active {
+    color: #fff;
+}
+
+@media (min-width: 992px) {
+    .site-nav .nav-link.active {
+        box-shadow: inset 0 -3px 0 var(--sq-amber);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .site-nav .nav-link.active {
+        background: rgba(255, 255, 255, 0.12);
+        border-radius: 0.5rem;
+    }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    padding: 3.5rem 0 4rem;
+}
+
+.hero-title {
+    font-size: clamp(2.2rem, 5.2vw, 3.6rem);
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    max-width: 16ch;
+}
+
+.hero-lead {
+    color: var(--sq-muted);
+    font-size: 1.15rem;
+    max-width: 34rem;
+}
+
+/* ---------- Ticket (hero + token page) ---------- */
+.ticket {
+    position: relative;
+    background: #fff;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    box-shadow: 0 18px 40px -18px rgba(13, 44, 77, 0.45);
+    max-width: 26rem;
+}
+
+.ticket-main {
+    padding: 1.75rem 1.75rem 1.5rem;
+}
+
+.ticket-label {
+    color: var(--sq-muted);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.ticket-number {
+    display: inline-block;
+    background: var(--sq-amber);
+    color: var(--sq-navy);
+    font-size: clamp(2.6rem, 8vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1;
+    padding: 0.18em 0.45em;
+    border-radius: 0.6rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.ticket-divider {
+    position: relative;
+    margin: 0 1.5rem;
+    border-top: 2px dashed var(--sq-line);
+}
+
+.ticket-divider::before,
+.ticket-divider::after {
+    content: "";
+    position: absolute;
+    top: -15px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--sq-bg);
+}
+
+.ticket-divider::before { left: -38px; }
+.ticket-divider::after { right: -38px; }
+
+.ticket-stub {
+    padding: 1.25rem 1.75rem 1.5rem;
+}
+
+.ticket-stub dt {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--sq-muted);
+}
+
+.ticket-stub dd {
+    margin: 0;
+    font-weight: 800;
+    font-size: 1.15rem;
+}
+
+/* ---------- Sections ---------- */
+.section {
+    padding: 4rem 0;
+}
+
+.section-white {
+    background: #fff;
+    border-top: 1px solid var(--sq-line);
+    border-bottom: 1px solid var(--sq-line);
+}
+
+.section-title {
+    font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+    line-height: 1.15;
+}
+
+.section-lead {
+    color: var(--sq-muted);
+    max-width: 36rem;
+}
+
+.steps li {
+    border-top: 3px solid var(--sq-blue);
+    padding-top: 1rem;
+}
+
+.step-num {
+    display: block;
+    font-size: 2.6rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--sq-blue);
+    margin-bottom: 0.5rem;
+}
+
+.feature-icon {
+    flex: 0 0 auto;
+    width: 2.9rem;
+    height: 2.9rem;
+    display: grid;
+    place-items: center;
+    border-radius: 0.8rem;
+    background: var(--sq-tint);
+    color: var(--sq-blue);
+    font-size: 1.35rem;
+}
+
+.office-list .list-group-item {
+    border-color: var(--sq-line);
+    padding: 1.1rem 1.25rem;
+}
+
+.office-list .list-group-item:hover {
+    background: var(--sq-tint);
+}
+
+/* ---------- Panels and forms ---------- */
+.panel {
+    background: #fff;
+    border: 1px solid var(--sq-line);
+    border-radius: 1rem;
+}
+
+.page-title {
+    font-weight: 800;
+}
+
+.form-control,
+.form-select {
+    border-color: #b8c6d4;
+    border-radius: 0.65rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--sq-blue);
+    box-shadow: 0 0 0 0.25rem rgba(14, 74, 132, 0.18);
+}
+
+.input-group .btn-outline-secondary {
+    --bs-btn-color: #55677d;
+    --bs-btn-border-color: #b8c6d4;
+    --bs-btn-hover-bg: var(--sq-tint);
+    --bs-btn-hover-color: var(--sq-navy);
+    --bs-btn-hover-border-color: #b8c6d4;
+    --bs-btn-active-bg: var(--sq-tint);
+    --bs-btn-active-color: var(--sq-navy);
+}
+
+/* ---------- Status page ---------- */
+.stat-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--sq-muted);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.stat-value {
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.progress {
+    height: 0.9rem;
+    border-radius: 999px;
+    background: var(--sq-tint);
+}
+
+.progress-bar {
+    background: var(--sq-blue);
+}
+
+.progress-bar.is-turn {
+    background: #1f8a5b;
+}
+
+/* ---------- FAQ ---------- */
+.accordion {
+    --bs-accordion-border-color: var(--sq-line);
+    --bs-accordion-active-bg: var(--sq-tint);
+    --bs-accordion-active-color: var(--sq-navy);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(14, 74, 132, 0.18);
+    --bs-accordion-border-radius: 1rem;
+    --bs-accordion-inner-border-radius: calc(1rem - 1px);
+}
+
+.accordion-button {
+    font-weight: 700;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    background: var(--sq-navy);
+    color: rgba(255, 255, 255, 0.85);
+    margin-top: 3rem;
+}
+
+.site-footer a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.site-footer .footer-brand i {
+    color: var(--sq-amber);
+}
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+}
