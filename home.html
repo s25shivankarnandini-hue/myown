@@ -3,285 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0d2c4d">
-    <meta name="description" content="Smart Queue helps students take a digital token for the college office and follow their place in line.">
     <title>Smart Queue Management System</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Bootstrap CSS + Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+    <!--Icons-->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Your CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="d-flex flex-column min-vh-100">
-    <a class="skip-link visually-hidden-focusable" href="#main">Skip to content</a>
-
-    <header class="sticky-top">
-        <nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark" aria-label="Main">
-            <div class="container">
-                <a class="navbar-brand" href="home.html">
-                    <i class="bi bi-ticket-perforated-fill" aria-hidden="true"></i>
-                    Smart Queue
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                        data-bs-target="#mainNav" aria-controls="mainNav"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="mainNav">
-                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
-                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="home.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="token.html">Get token</a></li>
-                        <li class="nav-item"><a class="nav-link" href="status.html">Queue status</a></li>
-                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
-                            <a id="authLink" class="btn btn-light btn-sm px-3" href="login.html">
-                                <i class="bi bi-box-arrow-in-right me-1" aria-hidden="true"></i><span>Log in</span>
-                            </a>
-                        </li>
-                    </ul>
+<body>
+    <header>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #0f4071;">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="home.html">
+            <i class="fa-solid fa-users"></i>
+        SMART QUEUE
+        </a>
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="home.html">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="login.html">
+                        <i class="fa-solid fa-user"></i> Login
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="token.html">
+                    <i class="fa-solid fa-ticket"></i> Get Token
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="status.html">
+                        <i class="fa-solid fa-chart-line"></i> Status
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">
+                        <i class="fa-solid fa-envelope"></i> Contact
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+</header>
+   <!-- Hero Section -->
+<section class="bg-light text-center py-5">
+    <div class="container">
+        <div class="mb-3">
+            <i class="fa-solid fa-users text-primary display-3"></i>
+        </div>
+        <h1 class="fw-bold text-primary">
+            SMART QUEUE MANAGEMENT SYSTEM
+        </h1>
+        <p class="lead mt-3">
+            <i class="fa-solid fa-clock"></i>
+            Manage your queue. Save your time.
+        </p>
+        <p class="text-muted">
+            <i class="fa-solid fa-laptop"></i>
+            Digital Solution to Manage Queue Efficiently
+            &amp; Reduce Waiting Time.
+        </p>
+        <a href="token.html" class="btn btn-primary mt-3 px-4">
+            <i class="fa-solid fa-ticket"></i>
+            Get Token
+        </a>
+    </div>
+</section>
+<!-- Features Section -->
+<section class="container py-5">
+    <h2 class="text-center fw-bold mb-4">
+        <i class="fa-solid fa-star text-warning"></i>
+        Our Features
+    </h2>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="fa-solid fa-ticket text-primary fs-1"></i>
+                    <h3 class="card-title mt-3">Digital Token</h3>
+                    <p class="card-text">
+                        Generate your queue token digitally.
+                    </p>
                 </div>
-            </div>
-        </nav>
-    </header>
-
-    <main id="main" class="flex-grow-1">
-
-        <!-- Hero -->
-        <section class="hero">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-7">
-                        <h1 class="hero-title">Get a token online. Wait wherever you like.</h1>
-                        <p class="hero-lead mt-3">
-                            Smart Queue lets students take a token for the college office and follow
-                            their place in line, so there is no need to stand in the corridor.
-                        </p>
-                        <div class="d-flex flex-wrap gap-3 mt-4">
-                            <a class="btn btn-primary btn-lg px-4" href="token.html">
-                                <i class="bi bi-ticket-perforated me-2" aria-hidden="true"></i>Get a token
-                            </a>
-                            <a class="btn btn-outline-primary btn-lg px-4" href="status.html">Check queue status</a>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <aside class="ticket mx-lg-0 mx-auto" aria-label="Queue snapshot">
-                            <div class="ticket-main">
-                                <p class="ticket-label">Now serving</p>
-                                <div class="ticket-number" id="heroNow">&mdash;</div>
-                            </div>
-                            <div class="ticket-divider"></div>
-                            <dl class="ticket-stub row g-3 mb-0">
-                                <div class="col-6">
-                                    <dt>Waiting</dt>
-                                    <dd id="heroWaiting">0</dd>
-                                </div>
-                                <div class="col-6">
-                                    <dt>Wait per person</dt>
-                                    <dd>About 2 min</dd>
-                                </div>
-                            </dl>
-                        </aside>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- How it works -->
-        <section class="section section-white" id="how">
-            <div class="container">
-                <h2 class="section-title mb-4">How it works</h2>
-                <ol class="steps row g-4 list-unstyled mb-0">
-                    <li class="col-md-4">
-                        <span class="step-num">1</span>
-                        <h3 class="h5">Get a token</h3>
-                        <p class="mb-0 text-muted">Choose your office, enter your name and take a digital token in a few seconds.</p>
-                    </li>
-                    <li class="col-md-4">
-                        <span class="step-num">2</span>
-                        <h3 class="h5">Follow your place</h3>
-                        <p class="mb-0 text-muted">See who is being served, how many people are ahead of you and about how long it will take.</p>
-                    </li>
-                    <li class="col-md-4">
-                        <span class="step-num">3</span>
-                        <h3 class="h5">Go when it is your turn</h3>
-                        <p class="mb-0 text-muted">The status page tells you when your token is called. Walk to the counter and get your work done.</p>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- Features and about -->
-        <section class="section" id="about">
-            <div class="container">
-                <div class="row g-5">
-                    <div class="col-lg-5">
-                        <h2 class="section-title">Built for busy college offices</h2>
-                        <p class="section-lead mt-3">
-                            Smart Queue Management System helps students manage college office queues
-                            digitally. Take a token, check your status and cut down unnecessary waiting time.
-                        </p>
-                    </div>
-                    <div class="col-lg-7">
-                        <div class="row g-4">
-                            <div class="col-sm-6 d-flex gap-3">
-                                <span class="feature-icon"><i class="bi bi-ticket-perforated" aria-hidden="true"></i></span>
-                                <div>
-                                    <h3 class="h6 mb-1">Digital token</h3>
-                                    <p class="mb-0 text-muted">Generate your queue token online, with no paper slip.</p>
-                                </div>
-                            </div>
-                            <div class="col-sm-6 d-flex gap-3">
-                                <span class="feature-icon"><i class="bi bi-graph-up" aria-hidden="true"></i></span>
-                                <div>
-                                    <h3 class="h6 mb-1">Live queue status</h3>
-                                    <p class="mb-0 text-muted">Your position refreshes by itself every few seconds.</p>
-                                </div>
-                            </div>
-                            <div class="col-sm-6 d-flex gap-3">
-                                <span class="feature-icon"><i class="bi bi-clock-history" aria-hidden="true"></i></span>
-                                <div>
-                                    <h3 class="h6 mb-1">Estimated wait</h3>
-                                    <p class="mb-0 text-muted">Know roughly how long you have before your turn.</p>
-                                </div>
-                            </div>
-                            <div class="col-sm-6 d-flex gap-3">
-                                <span class="feature-icon"><i class="bi bi-phone" aria-hidden="true"></i></span>
-                                <div>
-                                    <h3 class="h6 mb-1">Easy for everyone</h3>
-                                    <p class="mb-0 text-muted">Large text, clear colours and a layout that works on any phone or computer.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Offices -->
-        <section class="section section-white" id="offices">
-            <div class="container">
-                <div class="row g-5">
-                    <div class="col-lg-5">
-                        <h2 class="section-title">Choose your office</h2>
-                        <p class="section-lead mt-3">Pick where you need to go and we will fill in the department for you.</p>
-                    </div>
-                    <div class="col-lg-7">
-                        <div class="list-group office-list">
-                            <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="token.html?dept=Admission">
-                                <span><strong>Admission</strong><span class="d-block text-muted small">Admission forms, documents and enquiries</span></span>
-                                <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                            </a>
-                            <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="token.html?dept=Accounts">
-                                <span><strong>Accounts</strong><span class="d-block text-muted small">Fees, receipts and payments</span></span>
-                                <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                            </a>
-                            <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="token.html?dept=Examination">
-                                <span><strong>Examination</strong><span class="d-block text-muted small">Exam forms, hall tickets and results</span></span>
-                                <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                            </a>
-                            <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="token.html?dept=Other%20Office%20Work">
-                                <span><strong>Other office work</strong><span class="d-block text-muted small">Certificates and anything else</span></span>
-                                <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FAQ -->
-        <section class="section" id="faq">
-            <div class="container">
-                <div class="row g-5">
-                    <div class="col-lg-4">
-                        <h2 class="section-title">Common questions</h2>
-                    </div>
-                    <div class="col-lg-8">
-                        <div class="accordion" id="faqList">
-                            <div class="accordion-item">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
-                                        Do I need to log in to get a token?
-                                    </button>
-                                </h3>
-                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqList">
-                                    <div class="accordion-body">No. Signing in with your college email is optional for now. You can take a token with just your name and department.</div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
-                                        How is the waiting time worked out?
-                                    </button>
-                                </h3>
-                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqList">
-                                    <div class="accordion-body">We assume about 2 minutes for each person ahead of you. The real time can be shorter or longer depending on the work at the counter.</div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
-                                        Can I cancel my token?
-                                    </button>
-                                </h3>
-                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqList">
-                                    <div class="accordion-body">Yes. Open Queue status and choose Cancel my token. You can take a new one whenever you are ready.</div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h3 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
-                                        Will I get a notification when it is my turn?
-                                    </button>
-                                </h3>
-                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqList">
-                                    <div class="accordion-body">Not yet. Keep the Queue status page open and it will update by itself and show a green &ldquo;Your turn&rdquo; label.</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer class="site-footer">
-        <div class="container py-4">
-            <div class="row g-3 align-items-center justify-content-between">
-                <div class="col-md-auto footer-brand">
-                    <i class="bi bi-ticket-perforated-fill me-2" aria-hidden="true"></i>
-                    <strong>Smart Queue</strong>
-                    <span class="opacity-75">for college offices</span>
-                </div>
-                <div class="col-md-auto">
-                    <ul class="list-inline mb-0 small">
-                        <li class="list-inline-item"><a href="home.html">Home</a></li>
-                        <li class="list-inline-item"><a href="token.html">Get token</a></li>
-                        <li class="list-inline-item"><a href="status.html">Queue status</a></li>
-                        <li class="list-inline-item"><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-auto small opacity-75">&copy; 2026 Smart Queue Management System</div>
             </div>
         </div>
-    </footer>
-
-    <!-- Message toast -->
-    <div class="toast-container position-fixed bottom-0 end-0 p-3">
-        <div id="appToast" class="toast align-items-center border-0 text-bg-dark" role="status" aria-live="polite" aria-atomic="true">
-            <div class="d-flex">
-                <div class="toast-body" id="toastMsg"></div>
-                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="fa-solid fa-chart-line text-primary fs-1"></i>
+                    <h3 class="card-title mt-3">Queue Status</h3>
+                    <p class="card-text">
+                        Check your current queue position.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center h-100 shadow-sm p-3">
+                <div class="card-body">
+                    <i class="fa-solid fa-clock text-primary fs-1"></i>
+                    <h3 class="card-title mt-3">Save Time</h3>
+                    <p class="card-text">
+                        Reduce unnecessary waiting time in long queues.
+                    </p>
+                </div>
             </div>
         </div>
     </div>
-
+</section>
+<!-- About Section -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-3">
+            <i class="fa-solid fa-circle-info text-primary"></i>
+            About SQMS
+        </h2>
+        <p class="text-muted">
+            Smart Queue Management System helps students manage
+            college office queues digitally. Students can get a
+            token, check their queue status and reduce unnecessary
+            waiting time.
+        </p>
+    </div>
+</section>
+<!-- Footer -->
+    <footer class="text-center text-white py-3"
+        style="background-color: #0f4071;">
+         <p class="mb-0">
+        <i class="fa-solid fa-building-columns"></i>
+        &copy; 2026 Smart Queue Management System
+        </p>
+    </footer>
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Site JavaScript -->
+    <!-- Your JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
