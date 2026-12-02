@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Smart Queue</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container py-5 text-center">
+
+        <h1 class="text-primary fw-bold mb-4">
+            Smart Queue Admin
+        </h1>
+
+        <div class="card shadow p-4 mx-auto" style="max-width: 450px;">
+
+            <h4>Current Token</h4>
+
+            <p class="fs-1 fw-bold text-primary" id="adminCurrentToken">
+                T001
+            </p>
+
+            <button class="btn btn-primary mb-3" id="callNextBtn"
+                onclick="callNextToken()">
+                Call Next Token
+            </button>
+
+            <button class="btn btn-success" id="completeTokenBtn"
+             onclick="completeCurrentToken()">
+             Complete Current Token
+            </button>
+
+            <p id="adminMessage" class="mt-3 fw-bold"></p>
+            <div class="row mt-4">
+
+    <div class="col-md-6 mb-3">
+        <div class="card shadow p-3">
+            <h4 class="text-warning">Waiting Tokens</h4>
+            <h2 id="waitingCount">0</h2>
+            <div id="waitingTokens"></div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-3">
+        <div class="card shadow p-3">
+            <h4 class="text-success">Completed Tokens</h4>
+            <h2 id="completedCount">0</h2>
+            <div id="completedTokens"></div>
+        </div>
+    </div>
+
+</div>
+            <h3 class="mt-4">All Tokens</h3>
+            <div class="table-responsive">
+               <table class="table table-bordered table-striped">
+                  <thead class="table-dark">
+                     <tr>
+                        <th>Token</th>
+                        <th>Student Name</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                    </tr>
+                 </thead>
+               <tbody id="allTokensList">
+               </tbody>
+               </table>
+            </div>
+        </div>
+
+        <a href="home.html" class="btn btn-secondary mt-4">
+            Back to Home
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

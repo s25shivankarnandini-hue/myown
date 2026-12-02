@@ -49,6 +49,11 @@
                     Status</a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link" href="admin.html">
+                         <i class="fa-solid fa-user-shield"></i> Admin
+                    </a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link" href="contact.html">
                     <i class="fa-solid fa-envelope"></i>
                     Contact</a>
@@ -71,7 +76,7 @@
                 <div class="card-body">
                     <i class="fa-solid fa-spinner text-primary fs-1"></i>
                     <h4 class="card-title mt-3">Current Token</h4>
-                    <p class="fs-3 fw-bold" id="currentToken">A-01</p>
+                    <p class="fs-3 fw-bold" id="currentToken">T001</p>
                 </div>
             </div>
         </div>
@@ -81,7 +86,14 @@
                 <div class="card-body">
                     <i class="fa-solid fa-ticket text-primary fs-1"></i>
                     <h4 class="card-title mt-3">Your Token</h4>
-                    <p class="fs-3 fw-bold" id="yourToken">A-05</p>
+                    <p class="fs-3 fw-bold" id="yourToken">T001</p>
+                       <input type="text" id="searchToken"
+                        class="form-control mt-2"placeholder="Enter your token number">
+                           <button class="btn btn-primary mt-2"onclick="checkTokenStatus()">
+                             Check Status
+                           </button>
+
+                            <p id="tokenStatus" class="mt-2 fw-bold"></p>
                 </div>
             </div>
         </div>
@@ -101,7 +113,7 @@
                 <div class="card-body">
                     <i class="fa-solid fa-clock text-primary fs-1"></i>
                     <h4 class="card-title mt-3">Estimated Waiting Time</h4>
-                    <p class="fs-3 fw-bold">10 Minutes</p>
+                    <p class="fs-3 fw-bold" id="waitingTime">0 Minutes</p>
                 </div>
             </div>
         </div>
