@@ -36,6 +36,19 @@ async function migrate() {
 const server = http.createServer(async (req, res) => {
     try {
         const url = new URL(req.url, 'http://localhost:3000');
+        // LOGIN BACKEND
+        if (req.method === 'POST' && url.pathname === '/login') {
+        const s = await readBody(req);
+
+        const emailPattern = /^s[0-9]{2}_[a-zA-Z]+_[a-zA-Z]+@mgmcen\.ac\.in$/;
+        const passwordPattern = /^(?=.*[A-Za-z])(?=.*[0-9])(?=.*[@#$%^&*!]).{10,}$/;
+
+        if (!emailPattern.test(s.email) || !passwordPattern.test(s.password)) {
+        return send(res, 401, { message: 'Invalid email or password format' });
+    }
+
+    return send(res, 200, { message: 'Login successful!' });
+}
         // GENERATE TOKEN
         if (req.method === 'POST' && url.pathname === '/generate-token') {
             const s = await readBody(req);

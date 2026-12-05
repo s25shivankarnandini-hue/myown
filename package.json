@@ -20,6 +20,6 @@
   "homepage": "https://github.com/s25shivankarnandini-hue/myown#readme",
   "dependencies": {
     "dotenv": "^18.0.10",
-    "mysql2": "^3.26.0"
+    "mysql2": "^3.26.1"
   }
 }
